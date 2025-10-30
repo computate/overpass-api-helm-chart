@@ -37,8 +37,7 @@ RUN wget https://dev.overpass-api.de/releases/osm-3s_v${OVERPASS_VERSION}.tar.gz
   && ./configure --prefix="/app/osm-3s" \
   && make \
   && make install \
-  && cd .. \
-  && rm -rf osm-3s_v${OVERPASS_VERSION} osm-3s_v${OVERPASS_VERSION}.tar.gz
+  && cd ..
 
 # Set up environment variables
 ENV PATH="/app/osm-3s/bin:${PATH}" \
